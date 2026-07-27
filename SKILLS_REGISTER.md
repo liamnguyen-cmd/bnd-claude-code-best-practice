@@ -22,7 +22,7 @@ Owner of all skills unless noted: Liam Nguyen (Director).
 | Version | v1.0.1 (2026-07-27) — see `skills/bnd-project-execution/CHANGELOG.md` |
 | Notes / known issues | Companion standing directive: `CORE_LOOP.md`. Sources conflicted on context threshold / effort level — stricter reading chosen, marked as assumptions in SKILL.md footer. Worked example: `examples/example-run.md` (real 2026-07-25 commercial tender session, estimate #23). Portable register template for consuming repos: root `SKILLS_REGISTER_TEMPLATE.md`. |
 
-## Draft
+## Testing
 
 ### proposal-writing
 | Field | Value |
@@ -33,9 +33,9 @@ Owner of all skills unless noted: Liam Nguyen (Director).
 | Inputs required | Issued estimate ID; job type; per-project facts for narrative slots (missing facts → flagged, never invented) |
 | Outputs produced | Filled document (or fail-closed reason) + cent-level reconciliation + review-flag list + PII findings + next Director gate |
 | Current projects using it | None yet — not installed anywhere until `live` |
-| Last tested date | — (not yet exercised on a real issued estimate; promote after a supervised run) |
-| Version | v0.1.0 (2026-07-27) — see `skills/proposal-writing/CHANGELOG.md` |
-| Notes / known issues | Built 2026-07-27 from the Director-supplied commercial sample + governed masters/fill-service + N3 v0.2/N6 v0.2. Generation step is Keystone-coupled (tender endpoints). Was "blocked on real material" — unblocked when the commercial sample landed (2026-07-25) and the corpus tender docs were staged. |
+| Last tested date | 2026-07-27 — supervised run on real issued estimate #23 (commercial, L'Mour Dayspa fit-out): governed fill produced `tender_23.dc.html`, total $164,849.52 reconciled to the engine to the cent, trade rows summed to works ex-GST $149,863.20 exactly, percentages neutralised (Option A), 29 breakup lines from the estimate's own priced lines, zero HBCF in pricing, sample job fully replaced, 9 review flags surfaced. Run harness: the CI fake-cx pattern fed the real prod rows (read-only pull) — same governed code as the endpoint; the Render endpoint itself not exercised (Director-credential-gated). |
+| Version | v0.1.1 (2026-07-27) — see `skills/proposal-writing/CHANGELOG.md` |
+| Notes / known issues | Built 2026-07-27 from the Director-supplied commercial sample + governed masters/fill-service + N3 v0.2/N6 v0.2. Generation step is Keystone-coupled (tender endpoints). Promote to `live` after the Director reviews the #23 output (and ideally one endpoint-path run with Director credentials). Residential/remedial paths not yet exercised by this skill. |
 
 ## Planned (no SKILL.md — do not install)
 

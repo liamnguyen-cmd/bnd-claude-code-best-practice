@@ -1,7 +1,9 @@
 # proposal-writing
 
-**Status: draft (v0.1.0, 2026-07-27)** — built, not yet exercised on a real tender.
-Flips to `testing`/`live` after a supervised run on a real issued estimate.
+**Status: testing (v0.1.1, 2026-07-27)** — supervised run completed on real issued
+estimate #23 (commercial): reconciled to the engine to the cent, all verification
+gates passed, 9 review flags surfaced. Flips to `live` after the Director reviews
+the #23 output (see `CHANGELOG.md` for the run record and remaining gaps).
 
 The B&D tender/proposal drafting skill: the three real document structures
 (residential 18-sheet, remedial 14-sheet, commercial 11-section), the governed money
