@@ -1,24 +1,44 @@
 # bnd-claude-code-best-practice
 
-Shared Claude Code operating assets for Beams & Dreams.
+The Beams & Dreams internal skill library and shared Claude Code operating
+assets. Treat this as a product library, not a folder of prompts: one subfolder
+per skill, each with `SKILL.md`, `README.md`, `CHANGELOG.md`, and optional
+`examples/`; every skill tracked in the register.
 
-## Contents
+## Start here
 
-- [`CORE_LOOP.md`](CORE_LOOP.md) — the B&D core operating loop as a paste-ready
-  standing instruction for any surface: drop it into a project's `CLAUDE.md`, a
-  Cowork project's instructions, or a claude.ai project's custom instructions.
-- [`.claude/skills/bnd-project-execution/`](.claude/skills/bnd-project-execution/) —
-  the B&D core project execution skill (the standard operating loop for any multi-step
-  B&D task), distilled 2026-07-27 from the NotebookLM operating corpus. See its
-  [README](.claude/skills/bnd-project-execution/README.md) for what it does, when to
-  use it, and its limitations.
+- **[`SKILLS_REGISTER.md`](SKILLS_REGISTER.md)** — the index of every skill:
+  what it does, inputs/outputs, version, status, which projects use it.
+- **[`CORE_LOOP.md`](CORE_LOOP.md)** — the B&D core operating loop as a
+  paste-ready standing instruction for any surface (a project's `CLAUDE.md`,
+  Cowork project instructions, claude.ai project instructions).
 
-## Using a skill from this repo
+## Skill library (`skills/`)
 
-- Working inside this repo: skills under `.claude/skills/` load automatically.
-- In another project: copy the skill folder into that project's `.claude/skills/`,
-  or into `~/.claude/skills/` to make it available globally on your machine.
+- [`skills/bnd-project-execution/`](skills/bnd-project-execution/) — **live
+  v1.0.0** — the core operating loop as a triggerable skill.
+- `skills/estimating-core/` · `skills/proposal-writing/` ·
+  `skills/outreach-campaigns/` · `skills/content-production/` ·
+  `skills/obsidian-second-brain/` — **planned**, stub READMEs only; each states
+  its intended scope and what real source material it is blocked on. No
+  invented content ships (B&D never-bluff rule).
 
-The canonical, governed copy of `bnd-project-execution` lives in the
-`BEAMS_DREAMS_FULL_SYSTEM` repository; this repo mirrors it for cross-project reuse.
-When the two differ, the `BEAMS_DREAMS_FULL_SYSTEM` copy wins.
+## Installing a skill into a project
+
+1. Check the register: only `live` (or `testing`, knowingly) skills install.
+2. Copy the skill folder into the consuming repo's `.claude/skills/<name>/`
+   (or `~/.claude/skills/<name>/` for machine-global use). Claude Code and
+   Cowork auto-load it from there.
+3. Add the project to the skill's "Current projects using it" row in the
+   register.
+
+**This repo is the master for skills.** Installed copies win nothing on
+divergence — update here first, then re-copy outward. (The always-on core-loop
+*directive* embedded in `BEAMS_DREAMS_FULL_SYSTEM`'s `CLAUDE.md` remains
+governed by that repo; `CORE_LOOP.md` here mirrors it.)
+
+## Changing a skill
+
+Same commit/PR must carry: the SKILL.md change + `CHANGELOG.md` version bump +
+register row update. Re-test on a real task before flipping status to `live`
+and record the date in the register.

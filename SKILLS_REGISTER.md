@@ -1,0 +1,47 @@
+# B&D Skill Register
+
+The single index of every B&D Claude Skill. **Update this register in the same
+commit as any skill change** — a skill change without a register update is not
+finished. Statuses: `draft` → `testing` → `live` → `retired`. Planned skills
+(no SKILL.md yet) are listed as `planned`.
+
+Owner of all skills unless noted: Liam Nguyen (Director).
+
+## Live
+
+### bnd-project-execution
+| Field | Value |
+|---|---|
+| Folder path | `skills/bnd-project-execution/` |
+| What it does | The B&D core operating loop: plan-first → vertical slices → subagent delegation → deterministic verification → context hygiene → small clean increments → compound learnings into project memory |
+| When to use | Every multi-step B&D task, any project, code or not (auto-triggers where installed) |
+| Inputs required | The raw task ask; the project's `CLAUDE.md` + `notes/`; the project's governing constraints (invariants, gates, templates) |
+| Outputs produced | Task deliverable + 4-part report: outcome, verification evidence, memory update, next human gate |
+| Current projects using it | `BEAMS_DREAMS_FULL_SYSTEM` (installed at `.claude/skills/`, live on master since PR #229 + always-on `CLAUDE.md` directive since PR #231); any Cowork/claude.ai project where `CORE_LOOP.md` is pasted |
+| Last tested date | 2026-07-27 (triggered live in the authoring session; description-level trigger only — no eval suite yet) |
+| Version | v1.0.0 (2026-07-27) — see `skills/bnd-project-execution/CHANGELOG.md` |
+| Notes / known issues | Companion standing directive: `CORE_LOOP.md`. Sources conflicted on context threshold / effort level — stricter reading chosen, marked as assumptions in SKILL.md footer. No `examples/` yet. |
+
+## Planned (no SKILL.md — do not install)
+
+| Skill | Folder path | Intended purpose | Blocked on | Notes |
+|---|---|---|---|---|
+| estimating-core | `skills/estimating-core/` | Estimating domain rules of engagement (governed engine, true margin, overrides) | Scope decision vs. Keystone `CLAUDE.md` §1 + `estimate-reviewer` agent (must not duplicate/drift) | — |
+| proposal-writing | `skills/proposal-writing/` | Proposal/tender drafting with governed data flow | Real proposal playbook material in the NotebookLM corpus | Split plan item 2 (was `bnd-proposal-outreach`, split per Director structure) |
+| outreach-campaigns | `skills/outreach-campaigns/` | High-volume outreach fan-out with human-gated sending | Real outreach material (briefs, sent examples) | Split plan item 2 (other half) |
+| content-production | `skills/content-production/` | Brand-voice content with approval gates | Any real content examples | Weakest source support (split plan item 4) |
+| obsidian-second-brain | `skills/obsidian-second-brain/` | Vault taxonomy, heading hierarchy, relative links, diary entries | Decision whether vault conventions warrant a skill | Mandatory parts already live in `bnd-project-execution` step 9 (split plan item 3) |
+
+## Register maintenance rules
+
+1. One row/section per skill; new skill = new folder **and** new register entry
+   in the same PR.
+2. Any SKILL.md change bumps the skill's `CHANGELOG.md` version and the
+   register's Version + Last tested date.
+3. `Last tested date` means the skill was actually exercised on a real task —
+   not just edited.
+4. Retired skills keep their folder and register entry (status `retired`,
+   with the reason) — never delete history.
+5. This library repo is the **master** for skills. Consuming repos install
+   copies under their own `.claude/skills/`; on divergence, the library wins.
+   List every installing project in "Current projects using it".
