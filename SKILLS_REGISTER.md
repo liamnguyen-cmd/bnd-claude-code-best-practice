@@ -22,13 +22,27 @@ Owner of all skills unless noted: Liam Nguyen (Director).
 | Version | v1.0.0 (2026-07-27) — see `skills/bnd-project-execution/CHANGELOG.md` |
 | Notes / known issues | Companion standing directive: `CORE_LOOP.md`. Sources conflicted on context threshold / effort level — stricter reading chosen, marked as assumptions in SKILL.md footer. No `examples/` yet. |
 
+## Draft
+
+### proposal-writing
+| Field | Value |
+|---|---|
+| Folder path | `skills/proposal-writing/` |
+| What it does | B&D tender/proposal drafting: the three real document spines (residential/remedial/commercial), governed money model per type, verbatim standard wording blocks, verification gates (cent reconciliation, placeholder sweep, HBCF rules, PII check), fail-closed + human-send guardrails |
+| When to use | Any production, tailoring, or pre-issue review of a B&D tender/proposal |
+| Inputs required | Issued estimate ID; job type; per-project facts for narrative slots (missing facts → flagged, never invented) |
+| Outputs produced | Filled document (or fail-closed reason) + cent-level reconciliation + review-flag list + PII findings + next Director gate |
+| Current projects using it | None yet — not installed anywhere until `live` |
+| Last tested date | — (not yet exercised on a real issued estimate; promote after a supervised run) |
+| Version | v0.1.0 (2026-07-27) — see `skills/proposal-writing/CHANGELOG.md` |
+| Notes / known issues | Built 2026-07-27 from the Director-supplied commercial sample + governed masters/fill-service + N3 v0.2/N6 v0.2. Generation step is Keystone-coupled (tender endpoints). Was "blocked on real material" — unblocked when the commercial sample landed (2026-07-25) and the corpus tender docs were staged. |
+
 ## Planned (no SKILL.md — do not install)
 
 | Skill | Folder path | Intended purpose | Blocked on | Notes |
 |---|---|---|---|---|
 | estimating-core | `skills/estimating-core/` | Estimating domain rules of engagement (governed engine, true margin, overrides) | Scope decision vs. Keystone `CLAUDE.md` §1 + `estimate-reviewer` agent (must not duplicate/drift) | — |
-| proposal-writing | `skills/proposal-writing/` | Proposal/tender drafting with governed data flow | Real proposal playbook material in the NotebookLM corpus | Split plan item 2 (was `bnd-proposal-outreach`, split per Director structure) |
-| outreach-campaigns | `skills/outreach-campaigns/` | High-volume outreach fan-out with human-gated sending | Real outreach material (briefs, sent examples) | Split plan item 2 (other half) |
+| outreach-campaigns | `skills/outreach-campaigns/` | High-volume outreach fan-out with human-gated sending | Real outreach material (briefs, sent examples) | Split plan item 2 (other half; proposal-writing built 2026-07-27) |
 | content-production | `skills/content-production/` | Brand-voice content with approval gates | Any real content examples | Weakest source support (split plan item 4) |
 | obsidian-second-brain | `skills/obsidian-second-brain/` | Vault taxonomy, heading hierarchy, relative links, diary entries | Decision whether vault conventions warrant a skill | Mandatory parts already live in `bnd-project-execution` step 9 (split plan item 3) |
 
