@@ -1,5 +1,23 @@
 # Changelog — proposal-writing
 
+## v0.1.2 — 2026-07-27 (testing; full type coverage)
+
+- Supervised runs on the remaining two types, both on real issued estimates via
+  the same read-only harness:
+  - **#18 residential** (Parraweena Rd Miranda): total $4,376,142.51 incl GST +
+    HBCF reconciled to the cent; total present in all 3 required places; 8 trade
+    rows (5 scope + PS + Contingency + Margin); HBCF as the GST-free disbursement
+    line; zero stray placeholders; client/address filled; 6 review flags.
+  - **#22 remedial** (BD-652 Dulwich Hill): total $1,029,055.58 incl GST + HBCF
+    reconciled to the cent; 6 WP rows (4 scope + CONT + MGN); Builder Margin one
+    row (20% true-margin); contingency_pct neutralised; HBCF disbursement
+    $61,856.23 carried; sample job fully replaced; 8 review flags.
+- Line-sum pre-checks: #18's 11 prod lines = subtotal $3,200,101.57 exact;
+  #22's 4 WPs = subtotal $679,992.26 exact.
+- All three tender types now exercised on real data. Remaining to `live`:
+  Director review of the three outputs + one endpoint-path run (Director
+  credentials) proving the production render path.
+
 ## v0.1.1 — 2026-07-27 (testing)
 
 - First supervised run on a real issued estimate: commercial #23 (L'Mour Dayspa

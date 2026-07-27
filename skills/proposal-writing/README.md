@@ -1,9 +1,10 @@
 # proposal-writing
 
-**Status: testing (v0.1.1, 2026-07-27)** — supervised run completed on real issued
-estimate #23 (commercial): reconciled to the engine to the cent, all verification
-gates passed, 9 review flags surfaced. Flips to `live` after the Director reviews
-the #23 output (see `CHANGELOG.md` for the run record and remaining gaps).
+**Status: testing (v0.1.2, 2026-07-27)** — supervised runs completed on all three
+types against real issued estimates (#23 commercial, #18 residential, #22
+remedial): every total reconciled to the engine to the cent, all per-type gates
+passed. Flips to `live` after the Director reviews the three outputs plus one
+endpoint-path run (see `CHANGELOG.md` for run records).
 
 The B&D tender/proposal drafting skill: the three real document structures
 (residential 18-sheet, remedial 14-sheet, commercial 11-section), the governed money

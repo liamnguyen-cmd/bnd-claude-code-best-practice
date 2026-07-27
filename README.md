@@ -17,9 +17,9 @@ per skill, each with `SKILL.md`, `README.md`, `CHANGELOG.md`, and optional
 
 - [`skills/bnd-project-execution/`](skills/bnd-project-execution/) — **live
   v1.0.0** — the core operating loop as a triggerable skill.
-- [`skills/proposal-writing/`](skills/proposal-writing/) — **testing v0.1.1** —
+- [`skills/proposal-writing/`](skills/proposal-writing/) — **testing v0.1.2** —
   B&D tender/proposal drafting (three real document spines, governed money models,
-  standard wording, verification gates). Supervised run passed on real estimate #23
+  standard wording, verification gates). Supervised runs passed on real estimates #23, #18 and #22 (all three types)
   (2026-07-27); promotes to live on Director review of that output.
 - `skills/estimating-core/` · `skills/outreach-campaigns/` ·
   `skills/content-production/` · `skills/obsidian-second-brain/` — **planned**,
