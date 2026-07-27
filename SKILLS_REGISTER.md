@@ -19,8 +19,8 @@ Owner of all skills unless noted: Liam Nguyen (Director).
 | Outputs produced | Task deliverable + 4-part report: outcome, verification evidence, memory update, next human gate |
 | Current projects using it | `BEAMS_DREAMS_FULL_SYSTEM` (installed at `.claude/skills/`, live on master since PR #229 + always-on `CLAUDE.md` directive since PR #231); any Cowork/claude.ai project where `CORE_LOOP.md` is pasted |
 | Last tested date | 2026-07-27 (triggered live in the authoring session; description-level trigger only — no eval suite yet) |
-| Version | v1.0.0 (2026-07-27) — see `skills/bnd-project-execution/CHANGELOG.md` |
-| Notes / known issues | Companion standing directive: `CORE_LOOP.md`. Sources conflicted on context threshold / effort level — stricter reading chosen, marked as assumptions in SKILL.md footer. No `examples/` yet. |
+| Version | v1.0.1 (2026-07-27) — see `skills/bnd-project-execution/CHANGELOG.md` |
+| Notes / known issues | Companion standing directive: `CORE_LOOP.md`. Sources conflicted on context threshold / effort level — stricter reading chosen, marked as assumptions in SKILL.md footer. Worked example: `examples/example-run.md` (real 2026-07-25 commercial tender session, estimate #23). Portable register template for consuming repos: root `SKILLS_REGISTER_TEMPLATE.md`. |
 
 ## Planned (no SKILL.md — do not install)
 
