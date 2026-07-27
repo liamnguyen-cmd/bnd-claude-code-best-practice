@@ -3,7 +3,7 @@
 Paste this block into any project's `CLAUDE.md`, a Cowork project's instructions, or a
 claude.ai project's custom instructions so it applies to every chat on that surface.
 Distilled from the B&D NotebookLM operating corpus (2026-07). Full step-by-step
-procedure: the `bnd-project-execution` skill in this repo (`.claude/skills/`).
+procedure: the `bnd-project-execution` skill in this repo (`skills/bnd-project-execution/`).
 
 ---
 
