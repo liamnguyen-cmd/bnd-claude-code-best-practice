@@ -4,6 +4,9 @@ Shared Claude Code operating assets for Beams & Dreams.
 
 ## Contents
 
+- [`CORE_LOOP.md`](CORE_LOOP.md) — the B&D core operating loop as a paste-ready
+  standing instruction for any surface: drop it into a project's `CLAUDE.md`, a
+  Cowork project's instructions, or a claude.ai project's custom instructions.
 - [`.claude/skills/bnd-project-execution/`](.claude/skills/bnd-project-execution/) —
   the B&D core project execution skill (the standard operating loop for any multi-step
   B&D task), distilled 2026-07-27 from the NotebookLM operating corpus. See its
